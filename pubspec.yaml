@@ -1,0 +1,88 @@
+name: mua_match
+description: "MUA Match - Connect with Makeup Artists"
+publish_to: 'none'
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # UI and animations
+  lottie: ^3.1.2
+  flutter_animate: ^4.5.0
+  flutter_svg: ^2.0.10+1
+  
+  # State management
+  provider: ^6.1.2
+  
+  # Backend
+  http: ^1.2.2
+  
+  # Local storage
+  shared_preferences: ^2.3.2
+  
+  # Image handling
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  
+  # File handling
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  
+  # URL handling
+  url_launcher: ^6.3.1
+  
+  # Maps
+  google_maps_flutter: ^2.5.0
+  
+  # Charts and calendar
+  fl_chart: ^0.69.0
+  table_calendar: ^3.1.2
+  
+  # Internationalization
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/images/mua_banners/
+    - assets/images/placeholders/
+    - assets/nav-icons/
+    - assets/onboarding/
+  
+  # FONTS: Download en plaats de fonts in assets/fonts/ (zie assets/fonts/README.md)
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-ExtraBold.ttf
+  #         weight: 800
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #         weight: 400
+  #   - family: ProximaNova
+  #     fonts:
+  #       - asset: assets/fonts/ProximaNova-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/ProximaNova-Semibold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/ProximaNova-Bold.ttf
+  #         weight: 700
+  
+  generate: true
