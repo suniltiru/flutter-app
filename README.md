@@ -646,7 +646,18 @@ Voor vragen of ondersteuning:
 
 ---
 
-## 📊 Status
+## � Production Readiness Audit & Master TODO
+
+A comprehensive, evidence‑mapped Production Readiness Audit and prioritized Master TODO have been added to `docs/PRODUCTION_READINESS_AUDIT_AND_MASTER_TODO.md` (created 20‑Feb‑2026).
+
+- Contents: Executive summary, file‑level evidence, prioritized P0/P1/P2 TODOs, execution plan, issue templates.
+- Action: Review and assign P0 tasks (auth, bookings, chat, upload, payments).
+
+See: [Production Readiness Audit & Master TODO](docs/PRODUCTION_READINESS_AUDIT_AND_MASTER_TODO.md)
+
+---
+
+## �📊 Status
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.24.5-blue)
 ![Dart](https://img.shields.io/badge/Dart-3.5.4-blue)
